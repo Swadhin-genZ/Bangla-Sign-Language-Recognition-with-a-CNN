@@ -1,0 +1,10 @@
+# dataset: download it, do not commit it (see README)
+RSBdSL38*/
+rsbdsl38*/
+*.zip
+
+# model weights and notebook files
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
