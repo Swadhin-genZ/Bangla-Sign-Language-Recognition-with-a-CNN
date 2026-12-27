@@ -2,7 +2,10 @@
 
 A convolutional neural network built from scratch in PyTorch that recognises the 38 hand signs of the Bangla Sign Language alphabet from a photo.
 
-[![Watch the showcase video](docs/showcase-cover.jpg)](docs/showcase.mp4)
+
+https://github.com/user-attachments/assets/465b42d6-8fe7-4a3d-b38d-0448c0cfaefb
+
+
 
 ![Sample signs from the dataset](docs/samples.jpg)
 
